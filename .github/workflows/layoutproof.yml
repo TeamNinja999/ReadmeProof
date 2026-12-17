@@ -1,0 +1,21 @@
+name: LayoutProof
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: TeamNinja999/LayoutProof@000223881aa6dc21225f71f7989b1520fb9760d3
+        with:
+          target: index.html
+          widths: '320,390,768,1440'
+          fail-on: error
