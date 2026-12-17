@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReadmeProof · Local README checker</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<meta name="description" content="Check README links, images and headings offline in your browser.">
+<meta property="og:image" content="https://teamninja999.github.io/ReadmeProof/preview.png"></head>
+<body><main>
+<header><img width="42" src="icon.svg" alt="">ReadmeProof<a href="https://github.com/TeamNinja999/ReadmeProof">GitHub ↗</a></header>
+<h1>Catch broken references.</h1>
+<p>Paste Markdown or open a project folder to check local files too. Everything stays on your device.</p>
+<nav><button id="folder">Open folder</button><input type="file" id="files" webkitdirectory multiple hidden>
+<button id="sample">Try example</button><button id="clear">Clear</button></nav>
+<section><article><h2 id="name">README.md</h2><textarea aria-label="Markdown" spellcheck="false"></textarea></article>
+<article aria-live="polite"><h2 id="summary"></h2><div id="results"></div></article></section>
+<footer id="note"></footer>
+</main><script src="check.js"></script><script src="app.js"></script></body></html>

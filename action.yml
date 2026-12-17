@@ -1,0 +1,13 @@
+name: ReadmeProof
+description: Check a README for broken local Markdown references
+inputs:
+  file:
+    description: Markdown file to check
+    default: README.md
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        README_FILE: ${{ inputs.file }}
+      run: node "$GITHUB_ACTION_PATH/cli.js" "$README_FILE"

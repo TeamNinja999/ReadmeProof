@@ -1,0 +1,7 @@
+{
+  "name": "readmeproof",
+  "version": "1.0.0",
+  "license": "MIT",
+  "bin": {"readmeproof": "cli.js"},
+  "scripts": {"test": "node --test test.js && node cli.js"}
+}
